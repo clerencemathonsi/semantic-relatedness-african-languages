@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.log
+*.sqlite3
+*.db
+*.pkl
+*.h5
+*.ckpt
+*.pt
+*.pth
+*.tmp
+*.bak
+*.swp
+*.swo
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# VS Code
+.vscode/
+
+# MacOS
+.DS_Store
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# Results and models
+results/**/*.pt
+results/**/*.pth
+results/**/*.h5
+results/**/*.ckpt
+results/**/*.safetensors
+results/**/*.json
+results/**/*.csv
+results/**/*.log
+results/**/optimizer.pt
+results/**/scheduler.pt
+results/**/rng_state.pth
+results/**/trainer_state.json
+
+# Experiment outputs
+*.out
+*.err
+
+# Misc
+*.cache
+*.coverage
+*.mypy_cache/
+*.pytest_cache/
+
+# Ignore data folders
+SemRel2024/*/
+!SemRel2024/README.md
